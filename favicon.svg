@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="250" viewBox="0 0 250 250">
+  <title>WeLookup</title>
+  <defs>
+    <linearGradient id="brand" gradientUnits="userSpaceOnUse" x1="30" y1="27" x2="250" y2="225.8">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#3e50f6"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#brand)">
+    <path d="M230.2 192.5A125 125 0 1 0 199.6 225.3L184.4 209.6Q181.5 206.6 184.4 203.7L190 198.1L175.3 184.95A78.25 78.25 0 1 1 188.68 170.48L204 184.5L209.2 179.3Q212.1 176.4 215 179.3Z"/>
+    <circle cx="125.25" cy="125.25" r="46.5"/>
+  </g>
+</svg>
