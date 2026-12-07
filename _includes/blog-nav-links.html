@@ -1,0 +1,3 @@
+{% for item in site.data.navigation.primary %}
+<a href="{{ item.url | escape }}"{% if item.url == '/blog/' %}{% if page.url == item.url %} aria-current="page"{% else %} aria-current="location"{% endif %}{% endif %}>{{ item.label | escape }}</a>
+{% endfor %}

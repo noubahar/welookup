@@ -1,7 +1,12 @@
-<a class="blog-skip" href="#main">Skip to content</a>
-<header class="blog-header">
-  <div class="blog-shell blog-bar">
-    <a class="blog-brand" href="/"><img src="/welookuplogo.png" width="32" height="32" alt="">WeLookup</a>
-    <nav aria-label="Primary">{% for item in site.data.navigation.primary %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}</nav>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header is-scrolled">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="WeLookup homepage"><img src="/welookuplogo.png" width="34" height="34" alt=""><span>WeLookup</span></a>
+    <nav class="site-nav" aria-label="Primary navigation">{% include blog-nav-links.html %}</nav>
+    <details class="blog-mobile-menu">
+      <summary class="menu-button" aria-label="Navigation"><span class="material-symbols-rounded" aria-hidden="true">menu</span></summary>
+      <nav class="site-nav is-open" aria-label="Mobile navigation">{% include blog-nav-links.html %}</nav>
+    </details>
+    {% include blog-install.html label="Add to Chrome" class="button-small header-cta" %}
   </div>
 </header>

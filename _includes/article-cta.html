@@ -1,5 +1,14 @@
-{% assign campaign = page.cta_campaign | default: "blog_index" %}
+{% if include.final %}
+<section class="final-cta section-space blog-final">
+  <div class="shell final-cta-inner">
+    <h2>Analyze the store already open in Chrome.</h2>
+    <p>{{ include.copy | default: "Install WeLookup free and run local storefront analysis beside the page." | escape }}</p>
+    {% include blog-install.html label=include.label %}
+  </div>
+</section>
+{% else %}
 <aside class="blog-cta">
-  <p>{{ include.copy | default: "WeLookup is a free Chrome extension for examining public storefront technology in your browser." | escape }}</p>
-  <a class="blog-button" href="https://chromewebstore.google.com/detail/welookup/beocpennmliolhmgdiiacnkdpdpbcpmk?utm_source=welookup_blog&amp;utm_medium=organic_content&amp;utm_campaign={{ campaign | uri_escape }}">{{ include.label | default: "Get WeLookup for Chrome" | escape }}</a>
+  <p>{{ include.copy | escape }}</p>
+  {% include blog-install.html label=include.label %}
 </aside>
+{% endif %}

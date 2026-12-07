@@ -1,6 +1,6 @@
 {% assign entry = include.entry %}
 <article class="blog-card">
-  <img src="{{ entry.image | escape }}" alt="{{ entry.image_alt | escape }}" width="1200" height="630" loading="lazy">
+  <img src="{{ entry.image | escape }}" alt="{{ entry.image_alt | escape }}" width="1200" height="630"{% unless include.featured %} loading="lazy"{% endunless %}>
   <div>
     <h3><a href="{{ entry.url }}">{{ entry.title | escape }}</a></h3>
     <p>{{ entry.description | escape }}</p>

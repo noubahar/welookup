@@ -1,6 +1,7 @@
-<footer class="blog-footer">
-  <div class="blog-shell blog-bar">
-    <span>WeLookup</span>
-    <nav aria-label="Footer">{% for item in site.data.navigation.footer %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <a class="brand" href="/" aria-label="WeLookup homepage"><img src="/welookuplogo.png" width="30" height="30" alt=""><span>WeLookup</span></a>
+    <nav aria-label="Footer navigation">{% for item in site.data.navigation.footer %}<a href="{{ item.url | escape }}">{{ item.label | escape }}</a>{% endfor %}</nav>
+    <p>© {{ site.time | date: "%Y" }} WeLookup</p>
   </div>
 </footer>

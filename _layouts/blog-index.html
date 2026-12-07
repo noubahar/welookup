@@ -3,24 +3,32 @@
 {% include blog-head.html type="website" %}
 <body class="blog-page">
   {% include blog-header.html %}
-  <main id="main" class="blog-shell blog-home">
-    <h1>{{ page.title | escape }}</h1>
-    <p class="blog-lead">{{ page.description | escape }}</p>
+  <main id="main">
+    <section class="blog-intro">
+      <div class="shell">
+        <h1>{{ page.title | escape }}</h1>
+        <p class="blog-lead">{{ page.description | escape }}</p>
+      </div>
+    </section>
+    <div class="shell blog-home">
     {% assign featured = site.posts | where: "featured", true | first | default: site.posts.first %}
     {% if featured %}
-    <section><h2>Featured guide</h2>{% include blog-card.html entry=featured %}</section>
+    <section class="blog-featured"><h2>Featured guide</h2>{% include blog-card.html entry=featured featured=true %}</section>
     {% endif %}
+    {% if site.posts.size != 1 %}
     <section>
       <h2>Latest guides</h2>
       {% if site.posts.size > 0 %}
       <div class="blog-card-grid">
-        {% for post in site.posts %}{% include blog-card.html entry=post %}{% endfor %}
+        {% for post in site.posts %}{% unless post.url == featured.url %}{% include blog-card.html entry=post %}{% endunless %}{% endfor %}
       </div>
       {% else %}
       <p>Our first guide is in preparation. <a href="/feed.xml">Follow the RSS feed</a> for new articles.</p>
       {% endif %}
     </section>
-    {% include article-cta.html %}
+    {% endif %}
+    </div>
+    {% include article-cta.html final=true %}
   </main>
   {% include blog-footer.html %}
 </body>

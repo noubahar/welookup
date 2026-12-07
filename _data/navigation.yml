@@ -1,14 +1,28 @@
 primary:
-  - label: Home
-    url: /
+  - label: How it works
+    url: /#how-it-works
+  - label: Product
+    url: /#product
+  - label: Compatibility
+    url: /#compatibility
+  - label: Privacy
+    url: /#privacy
+  - label: FAQ
+    url: /#faq
   - label: Blog
     url: /blog/
 footer:
-  - label: Home
-    url: /
+  - label: Product
+    url: /#product
+  - label: How it works
+    url: /#how-it-works
+  - label: Compatibility
+    url: /#compatibility
   - label: Blog
     url: /blog/
   - label: Privacy policy
     url: /privacy-policy.html
+  - label: Support
+    url: mailto:support@welookup.info
   - label: RSS
     url: /feed.xml
