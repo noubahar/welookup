@@ -41,6 +41,7 @@
 .blog-toc ol { margin: 0; padding-left: 1.5rem; }
 .blog-page figure { margin: 2rem 0; }
 .blog-page figure img { border-radius: .65rem; }
+.blog-page .blog-product-screenshot { max-width: 28rem; margin-inline: auto; }
 .blog-page figcaption { color: #b3bed6; font-size: .9rem; margin-top: .6rem; }
 .blog-prose { font-size: 1.0625rem; }
 .blog-prose h2 { margin-top: 2.35rem; }

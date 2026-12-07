@@ -4,7 +4,7 @@ title: How to Detect What Technology a Website Uses
 description: Find the platform, storefront apps, and tools a website exposes. Learn to inspect page source, read Chrome Network requests, and verify each finding.
 slug: how-to-detect-website-technology
 date: 2026-12-07 16:36:00 +0330
-last_modified_at: 2026-12-07 16:36:00 +0330
+last_modified_at: 2026-12-07 16:51:00 +0330
 author: welookup-research
 image: /blog/assets/images/website-technology-guide.avif
 image_alt: "Website technology guide illustrating three evidence sources: HTML, network requests, and response headers"
@@ -77,3 +77,5 @@ Their signature libraries and confidence rules differ. Tools may also inspect di
 ### Can I do this without installing an extension?
 
 Yes. Page source, Elements, and Network are enough for occasional checks. WeLookup offers a repeatable workflow for storefronts. See [how the WeLookup side panel works](/#how-it-works) and [how WeLookup handles data](/privacy-policy.html).
+
+For Shopify-specific research, use the guides to [finding public app evidence](/blog/how-to-see-shopify-apps/) and [identifying the store’s theme](/blog/how-to-identify-shopify-theme/).
