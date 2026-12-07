@@ -1,0 +1,9 @@
+{% assign entry = include.entry %}
+{% assign modified = entry.last_modified_at | default: entry.date %}
+{% assign minutes = include.body | default: entry.content | strip_html | number_of_words | plus: 219 | divided_by: 220 | at_least: 1 %}
+<p class="blog-meta">
+  {% if include.byline %}<span>By {{ site.data.authors[entry.author].name | escape }}</span>{% endif %}
+  <span>Published <time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: "%b %d, %Y" }}</time></span>
+  <span>Updated <time datetime="{{ modified | date_to_xmlschema }}">{{ modified | date: "%b %d, %Y" }}</time></span>
+  <span>{{ minutes }} min read</span>
+</p>

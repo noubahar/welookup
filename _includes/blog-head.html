@@ -1,0 +1,20 @@
+{% assign canonical = page.url | absolute_url %}
+{% assign social_image = page.image | default: "/welookuplogo.png" | absolute_url %}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | WeLookup</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{{ canonical | escape }}">
+  <link rel="alternate" type="application/rss+xml" title="WeLookup Blog" href="{{ '/feed.xml' | absolute_url }}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/blog/assets/blog.css">
+  <meta property="og:type" content="{{ include.type }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ canonical | escape }}">
+  <meta property="og:image" content="{{ social_image | escape }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {% if include.type == "article" %}{% include article-schema.html %}{% endif %}
+</head>

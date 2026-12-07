@@ -1,0 +1,16 @@
+title: WeLookup
+url: https://welookup.info
+lang: en
+timezone: Asia/Tehran
+permalink: /blog/:slug/
+future: false
+show_drafts: false
+markdown: kramdown
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: blog-post
+      author: welookup-research

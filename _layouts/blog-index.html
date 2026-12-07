@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+{% include blog-head.html type="website" %}
+<body class="blog-page">
+  {% include blog-header.html %}
+  <main id="main" class="blog-shell blog-home">
+    <h1>{{ page.title | escape }}</h1>
+    <p class="blog-lead">{{ page.description | escape }}</p>
+    {% assign featured = site.posts | where: "featured", true | first | default: site.posts.first %}
+    {% if featured %}
+    <section><h2>Featured guide</h2>{% include blog-card.html entry=featured %}</section>
+    {% endif %}
+    <section>
+      <h2>Latest guides</h2>
+      {% if site.posts.size > 0 %}
+      <div class="blog-card-grid">
+        {% for post in site.posts %}{% include blog-card.html entry=post %}{% endfor %}
+      </div>
+      {% else %}
+      <p>Our first guide is in preparation. <a href="/feed.xml">Follow the RSS feed</a> for new articles.</p>
+      {% endif %}
+    </section>
+    {% include article-cta.html %}
+  </main>
+  {% include blog-footer.html %}
+</body>
+</html>

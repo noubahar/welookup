@@ -1,0 +1,7 @@
+<a class="blog-skip" href="#main">Skip to content</a>
+<header class="blog-header">
+  <div class="blog-shell blog-bar">
+    <a class="blog-brand" href="/"><img src="/welookuplogo.png" width="32" height="32" alt="">WeLookup</a>
+    <nav aria-label="Primary">{% for item in site.data.navigation.primary %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}</nav>
+  </div>
+</header>

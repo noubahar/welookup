@@ -1,0 +1,5 @@
+{% assign campaign = page.cta_campaign | default: "blog_index" %}
+<aside class="blog-cta">
+  <p>{{ include.copy | default: "WeLookup is a free Chrome extension for examining public storefront technology in your browser." | escape }}</p>
+  <a class="blog-button" href="https://chromewebstore.google.com/detail/welookup/beocpennmliolhmgdiiacnkdpdpbcpmk?utm_source=welookup_blog&amp;utm_medium=organic_content&amp;utm_campaign={{ campaign | uri_escape }}">{{ include.label | default: "Get WeLookup for Chrome" | escape }}</a>
+</aside>

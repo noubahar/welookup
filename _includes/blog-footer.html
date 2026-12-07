@@ -1,0 +1,6 @@
+<footer class="blog-footer">
+  <div class="blog-shell blog-bar">
+    <span>WeLookup</span>
+    <nav aria-label="Footer">{% for item in site.data.navigation.footer %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
+  </div>
+</footer>
