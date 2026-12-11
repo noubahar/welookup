@@ -254,68 +254,128 @@ These are appropriate considerations. But assessing the superiority of a product
 
 Merchant retention, customer satisfaction, support quality, service reliability, security, accessibility, pricing fairness, total cost of ownership, and measurable return on investment can all provide important evidence of product quality.
 
-A technically sophisticated application is not necessarily the product that delivers the greatest value to merchants. Without comparative evidence, technical excellence and platform alignment cannot by themselves establish overall superiority.
+A technically sophisticated implementation does not necessarily establish superior merchant outcomes. Similarly, a polished interface does not automatically demonstrate greater reliability, better customer support, or stronger economic value.
 
-The public Build Awards materials do not provide sufficient comparative data to assess these factors across winners and their competitors.
+The publicly available Build Awards announcements do not provide sufficient comparative data to determine how winning products performed against other candidates across these dimensions.
 
-Moreover, comparing a staff-management application with a discount app or a loyalty platform is difficult without specialized categories and clearly defined standards. Each product addresses different problems for different groups of merchants.
+The challenge becomes even greater when applications from fundamentally different categories are evaluated together.
 
-The winner profiles explain why Shopify admires these products. They do not necessarily demonstrate why those products were more deserving of recognition than their alternatives.
+A workforce management application, a discount engine, and a customer loyalty platform serve different purposes, address different markets, and generate value through different mechanisms.
 
-That distinction is essential to the credibility of any professional award.
+Without clearly defined award categories and evaluation frameworks, it is difficult to understand how such products can be meaningfully compared.
 
-## Developers Are Shopify’s Partners, Not Recipients of Its Favor
+Shopify’s announcements explain why the company admires particular applications. They do not necessarily establish why those applications were more deserving of recognition than other eligible products.
 
-A significant part of Shopify’s success rests on the investment of thousands of independent businesses that have built capabilities beyond the platform’s core offering.
+That is an important distinction.
 
-Developers help Shopify serve different industries, business models, and international markets without the company directly bearing the full cost of building every specialized capability itself.
+An endorsement of quality is not the same as a demonstrated finding of competitive superiority.
 
-The relationship between Shopify and its developers is not one-sided. Both contribute to the creation of economic value.
+## The Long-Term Value of a Historical Award Badge
 
-Developers’ expectations of transparent rules, fair competition, and an equal opportunity to be considered are therefore neither unreasonable nor requests for special treatment.
+Another issue concerns the duration and continuing relevance of the Build Award badge.
 
-Shopify expects developers to comply with technical standards, security requirements, pricing policies, and App Store rules. It is reasonable for developers to expect Shopify to be transparent and accountable when making decisions that can affect their commercial position.
+An application recognized in a particular year may subsequently undergo considerable changes. It may be acquired by another company, increase its prices, reduce its customer support capacity, experience technical problems, or fall behind competing products.
 
-An ecosystem cannot reasonably ask every participant to contribute continuously to its growth while distributing exceptional growth opportunities to a limited group through mechanisms that cannot be independently evaluated.
+The award remains a legitimate historical achievement. But historical achievement and current product quality are not identical.
 
-## How Shopify Could Improve the System
+When an award badge is displayed prominently within a live commercial listing, merchants may interpret it as a continuing endorsement of the product.
 
-The purpose of this critique should not be to eliminate programs that recognize innovation or prevent Shopify from introducing merchants to high-quality products. Properly designed, such programs can benefit the entire ecosystem.
+Although the year of recognition provides important context, Shopify should clearly distinguish between a historical accolade and an ongoing quality certification.
 
-Shopify could, however, strengthen the credibility of the Build Awards and reduce concerns about competitive fairness through several concrete reforms:
+A marketplace endorsement that carries potential commercial value deserves a clearly defined display policy, including its duration, its relationship to current product quality, and the circumstances under which it might be removed.
 
-- Establish a public annual process for applications or nominations.
-- Publish eligibility rules, judging criteria, and the evaluation method before the competition begins.
-- Create a judging panel that includes independent experts, developers, and merchants.
-- Introduce specialized categories so similar products are compared with one another.
-- Publish a list of finalists and a documented explanation of why the winners were selected.
-- Define a clear policy for the duration and conditions under which Build Award badges appear on app listings.
-- Create a route through which developers can submit products for consideration in App Store Stories.
-- Publish information about the rotation of featured apps and the distribution of promotional opportunities.
-- Provide a mechanism for feedback and appeals concerning selection processes.
+Otherwise, the competitive advantage associated with an award may outlast the conditions that originally justified it.
 
-Until the Build Awards process provides sufficient transparency, reconsidering how the badge appears on app listings would also be reasonable. Preserving the award as a historical professional distinction while limiting its ongoing commercial use would help separate recognition from direct marketplace endorsement.
+## Developers Are Partners in Shopify’s Success, Not Recipients of Its Generosity
 
-None of these proposals requires equal promotion for every application or ignores meaningful differences in product quality. The issue is equality of opportunity to compete for these advantages.
+The relationship between Shopify and its developer ecosystem is fundamentally reciprocal.
 
-## Conclusion: A Healthy Ecosystem Requires Transparent Rules
+Shopify provides developers with infrastructure, merchant access, distribution, and opportunities to build sustainable software businesses.
 
-The Shopify Build Awards are not inherently objectionable. Recognizing successful developers, presenting exemplary engineering, and encouraging innovation can contribute to the growth of the ecommerce industry.
+Developers, in return, expand the capabilities of the platform, address specialized merchant requirements, and invest in products that Shopify does not necessarily have the resources or strategic interest to develop itself.
 
-But an award’s credibility does not derive solely from the reputation of its organizer or the quality of its winners. It also depends on the transparency of its selection process and the trust of those invited to compete.
+This arrangement allows Shopify to serve a broader range of industries, business models, and international markets without directly bearing the full cost of developing every capability its merchants require.
 
-In its current publicly documented form, the Build Awards more closely resemble a mechanism for showcasing products Shopify favors and advancing the company’s strategic direction than an independent, assessable competition among developers.
+Independent developers are therefore not simply beneficiaries of Shopify’s ecosystem. They are active participants in creating its economic value.
 
-Combining the award with commercial badges on app listings, editorial features, and privileged visibility takes the issue beyond an annual ceremony. It becomes a question of marketplace governance, concentrated power, and competitive fairness.
+Their expectation of transparent rules, fair competition, and meaningful access to growth opportunities should not be interpreted as a request for preferential treatment.
 
-Shopify has every right to highlight products it admires. But when those choices become commercial advantages inside a marketplace Shopify itself controls, the company assumes a greater responsibility to explain the rules and mechanisms through which those advantages are distributed.
+Shopify expects developers to comply with detailed technical requirements, security standards, pricing policies, and marketplace regulations.
 
-Thousands of developers around the world have invested years of capital, expertise, and labor in Shopify’s ecosystem. They do not necessarily expect an award, free promotion, or special support. They expect their success to depend primarily on the quality of their products, the work of their teams, and the value they create for customers.
+It is reasonable for developers to expect a comparable degree of transparency and accountability from Shopify when it makes decisions that may affect their commercial prospects.
 
-Developers are not asking Shopify to declare everyone a winner. They are asking for everyone to have a genuine opportunity to win.
+A platform cannot indefinitely depend on the collective investment of thousands of independent businesses while treating the distribution of valuable growth opportunities as an exclusively discretionary matter.
 
-The future of a healthy ecosystem depends not only on the quality of its best products, but also on the quality of the rules that allow the best products to emerge.
+The costs of building the ecosystem are widely distributed. Access to the opportunities that ecosystem creates should be governed by principles capable of earning the confidence of its participants.
+
+## What Shopify Should Change
+
+The objective of this criticism is not to eliminate the Build Awards or prevent Shopify from recommending high-quality applications.
+
+Both initiatives can create genuine value when designed responsibly. Merchants benefit from useful product recommendations, and developers benefit from examples of exceptional product development.
+
+The challenge is ensuring that these programs strengthen competition rather than undermine confidence in its fairness.
+
+Several practical reforms could help Shopify achieve that objective.
+
+**Establish an open nomination process.** Eligible developers should have a publicly accessible mechanism to nominate their products for consideration in the annual Build Awards.
+
+**Publish the rules before the competition begins.** Eligibility requirements, evaluation criteria, judging methodology, and the overall timeline should be available to all participants.
+
+**Introduce independent perspectives into the judging process.** Merchants, industry specialists, and independent technical experts could help ensure that evaluation extends beyond Shopify’s own strategic priorities.
+
+**Create meaningful award categories.** Products should be evaluated against relevant competitors or clearly defined dimensions of excellence, such as merchant experience, technical innovation, accessibility, customer support, or measurable business impact.
+
+**Publish finalists and substantive judging explanations.** Developers should be able to understand not only why winners were selected, but also how their achievements distinguished them from other candidates.
+
+**Establish conflict-of-interest safeguards.** The selection process should include clear policies governing relationships between judges, Shopify employees, and participating businesses.
+
+**Reconsider the commercial use of Build Award badges.** Until a transparent and accessible selection process exists, Shopify should reconsider displaying these badges as prominent marketplace endorsements. At a minimum, their duration and conditions of use should be clearly defined.
+
+**Create an accessible pathway to editorial featuring.** Developers should have a mechanism to introduce their products for consideration in Stories and other editorial collections, without depending entirely on being discovered by Shopify’s internal teams.
+
+**Improve the rotation of featured placements.** Commercially valuable editorial positions should operate under policies that prevent unnecessary concentration of visibility among a limited group of products.
+
+**Publish aggregate transparency reports.** Information about the distribution of promotional opportunities across app categories, geographic regions, company sizes, and stages of business development would help the ecosystem evaluate whether access is broadly equitable.
+
+**Provide mechanisms for feedback and accountability.** Developers should have appropriate channels through which they can raise concerns about selection practices, editorial visibility, and the fairness of marketplace policies.
+
+None of these reforms requires Shopify to promote every application equally. Nor would they prevent the company from recognizing genuine excellence.
+
+Fair competition does not mean equal outcomes. It means meaningful and equitable access to the opportunity to achieve those outcomes.
+
+## The Future of Shopify Depends on the Health of Its Ecosystem
+
+The Shopify Build Awards is not inherently a misguided initiative.
+
+Celebrating exceptional developers, showcasing innovative products, and encouraging higher engineering standards can all contribute positively to the future of commerce.
+
+But the credibility of an award depends on more than the reputation of its organizer or the apparent quality of its winners. It also depends on the integrity of the selection process and the confidence of those who are expected to compete.
+
+In its current publicly documented form, the Build Awards appears to function more as an instrument of editorial endorsement and strategic ecosystem management than as an independently assessable competition.
+
+The combination of selective recognition, prominent award badges, editorial featuring, and privileged visibility raises questions that extend far beyond an annual awards ceremony.
+
+These are questions about market governance, institutional accountability, competitive neutrality, and the distribution of commercial opportunity.
+
+Shopify has every right to recognize products it admires and to encourage developers to build better software. But when those choices translate into commercial advantages inside a marketplace it controls, the responsibility to explain how those advantages are distributed becomes considerably greater.
+
+Thousands of developers around the world have invested years of capital, expertise, and labor into building the Shopify ecosystem. They maintain products around the clock, support merchants across time zones, navigate continuous technical changes, and assume the financial risks associated with building independent software businesses.
+
+Their success is inseparable from the success of the platform itself.
+
+They should not have to rely on discretionary recognition, informal visibility, or proximity to decision-makers to access opportunities that materially influence their ability to compete.
+
+They are not asking Shopify to make every developer a winner.
+
+They are asking Shopify to give every developer a fair opportunity to become one.
+
+Ultimately, the strength of an ecosystem should be measured not only by the quality of the products it celebrates, but also by the fairness of the conditions under which exceptional products can emerge.
+
+For a company that has built its reputation around empowering entrepreneurs and making commerce better for everyone, that distinction should matter.
 
 ---
 
-**Editorial note:** This article is an analytical critique based on publicly available Shopify announcements, developer documentation, app listings, and discussions in Shopify’s official developer community. It distinguishes documented evidence from structural conflicts of interest and potential economic consequences. Shopify’s internal judging process, the financial effect of award badges, and the existence of discriminatory selection practices are not presented as established facts because sufficient public data is not available.
+**Editorial note:** The English version has been adapted for publication rather than translated literally. It uses an editorial tone appropriate for an international e-commerce audience, retains the original source links, and distinguishes documented practices from potential competitive consequences.
+
+The article deliberately avoids alleging intentional discrimination, favoritism, unlawful conduct, or measurable financial harm without supporting evidence. Its central criticism concerns the transparency, accessibility, and accountability of Shopify's marketplace governance.
