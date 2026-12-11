@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Shopify Build Awards and marketplace competition</title>
+  <desc id="desc">A gold award badge between app tiles and a marketplace grid, illustrating the relationship between recognition and competition.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070912"/>
+      <stop offset="1" stop-color="#14213d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe29a"/>
+      <stop offset="0.5" stop-color="#f4b942"/>
+      <stop offset="1" stop-color="#c77d12"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" rx="36" fill="url(#bg)"/>
+  <circle cx="190" cy="110" r="210" fill="#5b8cff" opacity=".1"/>
+  <circle cx="1050" cy="560" r="260" fill="#26c281" opacity=".08"/>
+  <g opacity=".7" fill="none" stroke="#7f8fb3" stroke-width="2">
+    <path d="M190 210h190M820 210h190M190 420h190M820 420h190"/>
+    <path d="M380 210l125 80M820 210l-125 80M380 420l125-80M820 420l-125-80"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="90" y="150" width="290" height="120" rx="24" fill="#11182a" stroke="#2e3b58"/>
+    <rect x="820" y="150" width="290" height="120" rx="24" fill="#11182a" stroke="#2e3b58"/>
+    <rect x="90" y="360" width="290" height="120" rx="24" fill="#11182a" stroke="#2e3b58"/>
+    <rect x="820" y="360" width="290" height="120" rx="24" fill="#11182a" stroke="#2e3b58"/>
+  </g>
+  <g fill="#a9b5cf">
+    <circle cx="145" cy="210" r="24" fill="#5b8cff"/>
+    <rect x="188" y="187" width="135" height="13" rx="6"/>
+    <rect x="188" y="214" width="104" height="10" rx="5" opacity=".55"/>
+    <circle cx="875" cy="210" r="24" fill="#26c281"/>
+    <rect x="918" y="187" width="135" height="13" rx="6"/>
+    <rect x="918" y="214" width="104" height="10" rx="5" opacity=".55"/>
+    <circle cx="145" cy="420" r="24" fill="#9d78ff"/>
+    <rect x="188" y="397" width="135" height="13" rx="6"/>
+    <rect x="188" y="424" width="104" height="10" rx="5" opacity=".55"/>
+    <circle cx="875" cy="420" r="24" fill="#ff7c72"/>
+    <rect x="918" y="397" width="135" height="13" rx="6"/>
+    <rect x="918" y="424" width="104" height="10" rx="5" opacity=".55"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M485 170h230v235c0 84-68 126-115 145-47-19-115-61-115-145z" fill="#101729" stroke="url(#gold)" stroke-width="7"/>
+    <circle cx="600" cy="305" r="78" fill="url(#gold)"/>
+    <path d="M600 250l18 37 41 6-30 29 7 41-36-19-36 19 7-41-30-29 41-6z" fill="#151c2d"/>
+    <path d="M548 376l-28 92 70-35 10 70 10-70 70 35-28-92" fill="url(#gold)"/>
+  </g>
+  <text x="600" y="92" text-anchor="middle" fill="#f7f9ff" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800">Shopify Build Awards</text>
+  <text x="600" y="595" text-anchor="middle" fill="#a9b5cf" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="600">Recognition, visibility, and fair competition</text>
+</svg>
